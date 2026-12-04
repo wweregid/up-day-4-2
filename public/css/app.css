@@ -1,0 +1,77 @@
+@font-face {
+    font-family: 'Roboto';
+    src: url('../fonts/Roboto-Light.ttf') format('truetype');
+    font-weight: 300;
+    font-style: normal;
+}
+
+@font-face {
+    font-family: 'Roboto';
+    src: url('../fonts/Roboto-Regular.ttf') format('truetype');
+    font-weight: 400;
+    font-style: normal;
+}
+
+@font-face {
+    font-family: 'Roboto';
+    src: url('../fonts/Roboto-SemiBold.ttf') format('truetype');
+    font-weight: 600;
+    font-style: normal;
+}
+
+@font-face {
+    font-family: 'Roboto';
+    src: url('../fonts/Roboto-Bold.ttf') format('truetype');
+    font-weight: 700;
+    font-style: normal;
+}
+
+:root {
+    --bs-body-font-family: 'Roboto', sans-serif;
+    --bs-body-font-size: 16px;
+}
+
+body {
+    font-family: 'Roboto', sans-serif;
+    font-size: 16px;
+    font-weight: 400;
+    background-color: #CED4DA;
+    color: #343A40;
+}
+
+h1 { font-size: 36px; font-weight: 700; }
+h2 { font-size: 24px; font-weight: 600; }
+h3 { font-size: 18px; font-weight: 600; }
+small, .small, .form-text { font-size: 12px; font-weight: 300; }
+
+.navbar-site { background-color: #343A40; }
+.navbar-site .navbar-brand,
+.navbar-site .nav-link,
+.navbar-site .navbar-text { color: #FFFFFF; }
+.navbar-site .nav-link:hover { color: #28A745; }
+
+.btn-primary {
+    --bs-btn-bg: #28A745;
+    --bs-btn-border-color: #28A745;
+    --bs-btn-hover-bg: #218838;
+    --bs-btn-hover-border-color: #218838;
+    --bs-btn-active-bg: #218838;
+    --bs-btn-active-border-color: #218838;
+    --bs-btn-disabled-bg: #28A745;
+    --bs-btn-disabled-border-color: #28A745;
+    --bs-btn-color: #FFFFFF;
+    --bs-btn-hover-color: #FFFFFF;
+    --bs-btn-active-color: #FFFFFF;
+}
+
+.form-control:focus,
+.form-select:focus {
+    border-color: #28A745;
+    box-shadow: 0 0 0 0.25rem rgba(40, 167, 69, 0.25);
+}
+
+.card-site { background-color: #FFFFFF; border: 1px solid #CED4DA; }
+.table-site { --bs-table-bg: #FFFFFF; }
+.table-site thead th { background-color: #343A40; color: #FFFFFF; font-weight: 600; }
+a { color: #343A40; }
+a:hover { color: #28A745; }
